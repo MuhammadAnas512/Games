@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cyan glow dot - top left -->
+    <path android:pathData="M28,28 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#36E4DA"/>
+    <!-- Violet dot - top right -->
+    <path android:pathData="M80,28 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#9B72FF"/>
+    <!-- Gold dot - bottom center -->
+    <path android:pathData="M54,80 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#F5C76B"/>
+
+    <!-- Connecting lines forming a triangle -->
+    <path android:pathData="M28,28 L80,28"
+        android:strokeColor="#36E4DA"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M80,28 L54,80"
+        android:strokeColor="#9B72FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M54,80 L28,28"
+        android:strokeColor="#F5C76B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Center dot -->
+    <path android:pathData="M54,54 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#FFFFFF"
+        android:alpha="0.9"/>
+</vector>
